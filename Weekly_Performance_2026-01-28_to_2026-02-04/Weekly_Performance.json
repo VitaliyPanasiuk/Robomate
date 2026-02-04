@@ -1,0 +1,33 @@
+{
+    "report_start": "2026-01-28T05:47:23.993681+00:00",
+    "metrics": {
+        "new_requests": 8,
+        "closed_requests": 5,
+        "avg_processing_hours": 0.47,
+        "overdue_requests": 3
+    },
+    "service_stats": [
+        {
+            "Service Type": "Consulting",
+            "Count": 4
+        },
+        {
+            "Service Type": "Automation",
+            "Count": 2
+        },
+        {
+            "Service Type": "Technical support",
+            "Count": 1
+        },
+        {
+            "Service Type": "ADS",
+            "Count": 1
+        }
+    ],
+    "top_performers": [
+        {
+            "Consultant Name": "Vitalii",
+            "Closed This Week": 5
+        }
+    ]
+}

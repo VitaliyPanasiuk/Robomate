@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  robomate:
+    build: .
+    container_name: robomate-report-generator
+    volumes:
+      # Mount reports directory to persist generated reports
+      - ./reports:/app/reports
+      # Mount .env file for configuration
+      - ./.env:/app/.env:ro
+    environment:
+      - API_KEY=${API_KEY}
+      - BASE_ID=${BASE_ID}
+      - TABLE_NAME=${TABLE_NAME:-Requests}
+      - REPORTS_DIR=/app/reports
+    # Restart policy
+    restart: "no"
