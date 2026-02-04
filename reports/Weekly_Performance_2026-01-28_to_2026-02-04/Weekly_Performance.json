@@ -1,23 +1,23 @@
 {
-    "report_start": "2026-01-28T05:47:23.993681+00:00",
+    "report_start": "2026-01-28T14:39:24.902448+00:00",
     "metrics": {
-        "new_requests": 8,
+        "new_requests": 10,
         "closed_requests": 5,
-        "avg_processing_hours": 0.47,
-        "overdue_requests": 3
+        "avg_processing_hours": 0.39,
+        "overdue_requests": 4
     },
     "service_stats": [
         {
             "Service Type": "Consulting",
-            "Count": 4
+            "Count": 5
+        },
+        {
+            "Service Type": "Technical support",
+            "Count": 2
         },
         {
             "Service Type": "Automation",
             "Count": 2
-        },
-        {
-            "Service Type": "Technical support",
-            "Count": 1
         },
         {
             "Service Type": "ADS",
